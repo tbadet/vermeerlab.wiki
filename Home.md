@@ -8,16 +8,13 @@
 ##### for those that are not familiar with markdown, here is a quick [tuto](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet).      
 
 
-***
-
-0. General information
 
 ***
 
-1. Protocols
 
-***
+### 0. General
 
-2. Code
+### 1. Protocols
 
-***
+### 2. Code
+
