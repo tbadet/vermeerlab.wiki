@@ -9,7 +9,7 @@ The wiki is public so that anyone can access and edit it, it's meant as a collab
 
 
 ```
-for those that are not familiar with markdown, here is a quick [tuto](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet).      
+for those that are not familiar with how to write text using markdown architecture, here is a quick [tuto](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet).      
 
 
 Meetings, communication and advice
