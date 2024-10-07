@@ -58,6 +58,6 @@ _Writing_
 **3. Data analyses**
 ------------------------------------
 3.0 [[Setting up your Mac / Ubuntu]]  
-3.1 [[Stats]]
+3.1 [[Stats]]  
 3.2 [[Nice vizualisation tips]]
  
