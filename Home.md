@@ -18,7 +18,15 @@ for those that are not familiar with markdown, here is a quick [tuto](https://gi
 
 ### 0. General
 
+_any general piece of information_
+
+
 ### 1. Protocols
 
+_lab protocols and other cheat-sheets_
+
 ### 2. Code
+
+_code for data analysis / figure making_
+
 
