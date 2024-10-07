@@ -56,18 +56,18 @@ _Writing_
 1.5 [[Work computers, paid software, monitors, accessories]]  
 
 
-**3. Lab best practices, protocols and new-to-the-lab tips**
+**2. Lab best practices, protocols and new-to-the-lab tips**
 ------------------------------------
 [[Guidance for the molecular biology lab]]
 
-3.0 [[General protocols]]  
-3.1 [[Autoclave]]  
-3.2 [[Working at the sterile bench]]  
+2.0 [[General protocols]]  
+2.1 [[Autoclave]]  
+2.2 [[Working at the sterile bench]]  
 
 
 
-**5. Data analyses**
+**3. Data analyses**
 ------------------------------------
-5.1 [[Setting up your Mac / Ubuntu]]  
-
-
+3.0 [[Working with R]]  
+3.1 [[Stats]]  
+3.2 [[Nice vizualisation tips]]  
